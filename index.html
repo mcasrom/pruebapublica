@@ -47,6 +47,8 @@ body{background:var(--bg);color:var(--text);font-family:var(--sans);line-height:
 .card-soon:hover{border-color:var(--line);transform:none}
 .soon-tag{font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-dim);border:1px dashed var(--text-faint);border-radius:8px;padding:6px 14px}
 .card-soon:hover .soon-tag{color:var(--text-dim)}
+.card-featured{border-color:var(--hover-border);box-shadow:0 12px 30px rgba(0,0,0,.22);background:linear-gradient(180deg,var(--bg-panel),var(--bg-panel-2))}
+.card-featured:hover{border-color:var(--amber)}
 .card{display:block;background:var(--bg-panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;text-decoration:none;color:var(--text);transition:border-color .15s ease,transform .15s ease}
 .card:hover{border-color:var(--hover-border);transform:translateY(-2px)}
 .thumb{position:relative;height:150px;background:var(--bg-panel-2);display:flex;align-items:center;justify-content:center;overflow:hidden}
@@ -99,7 +101,7 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 10px;text
 @media(max-width:760px){.picks{grid-template-columns:1fr}}
 </style>
 </head>
-<body><div id="blackout-banner" role="status" style="position:relative;z-index:9999;padding:10px 16px;background:#fff3cd;color:#3d2b00;border-bottom:1px solid #e6c76a;text-align:center;font:600 13px/1.45 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif">Blackout electoral 24–28-N · El Observatorio 29N mantiene su archivo histórico congelado; no se publican ni actualizan sondeos. <a href="https://elecciones29n.pruebapublica.com/" style="color:#6b4b00">Ver archivo</a></div>
+<body><div id="29n-banner" role="status" style="position:relative;z-index:9999;padding:10px 16px;background:#e9f4ef;color:#12352f;border-bottom:1px solid #b9d8cf;text-align:center;font:600 13px/1.45 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif">29-N · El Observatorio 29N mantiene los datos electorales y su archivo histórico. A la espera de la encuesta postelectoral del CIS. <a href="https://elecciones29n.pruebapublica.com/?utm_source=pruebapublica&amp;utm_medium=banner&amp;utm_campaign=29n" style="color:#0e6b5c">Consultar el Observatorio ↗</a></div>
 <div class="wrap">
   <div class="top">
     <div class="brand"><span class="dot"></span> pruebapublica.com</div>
@@ -126,7 +128,7 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 10px;text
         <a href="https://analisis.pruebapublica.com" target="_blank" rel="noopener noreferrer"><span class="lbl">[ANÁLISIS]</span> Lectura crítica del poder, sin filiación</a>
         <a href="https://fimi.viajeinteligencia.com" target="_blank" rel="noopener noreferrer"><span class="lbl fimi">[FIMI]</span> Radar OSINT de desinformación en vivo</a>
         <a href="https://radar.viajeinteligencia.com/railes-cifras.html?utm_source=pruebapublica&utm_medium=ticker&utm_campaign=railes" target="_blank" rel="noopener noreferrer"><span class="lbl fimi">[RAÍLES]</span> Alta velocidad: red, uso y seguridad, con fuente</a>
-        <a href="https://elecciones29n.pruebapublica.com/?utm_source=pruebapublica&utm_medium=ticker&utm_campaign=29n" target="_blank" rel="noopener noreferrer"><span class="lbl fimi">[29N]</span> Sondeos del 29N, con rango y sin pronóstico</a>
+        <a href="https://elecciones29n.pruebapublica.com/?utm_source=pruebapublica&utm_medium=ticker&utm_campaign=29n" target="_blank" rel="noopener noreferrer"><span class="lbl fimi">[29N]</span> Observatorio 29N: datos electorales y archivo</a>
         <a href="https://vivienda.pruebapublica.com" target="_blank" rel="noopener noreferrer"><span class="lbl">[VIVIENDA]</span> Precio del alquiler y desahucios, con fuente</a>
         <a href="https://agenda.pruebapublica.com/?utm_source=pruebapublica&utm_medium=ticker&utm_campaign=agenda" target="_blank" rel="noopener noreferrer"><span class="lbl">[AGENDA]</span> Tu agenda local, sin cuenta ni rastreo</a>
         <a href="https://pulso.pruebapublica.com/?utm_source=pruebapublica&utm_medium=ticker&utm_campaign=pulso" target="_blank" rel="noopener noreferrer"><span class="lbl">[PULSO]</span> Precios de la cesta cotidiana, con método abierto</a>
@@ -164,6 +166,15 @@ footer{border-top:1px solid var(--line);margin-top:40px;padding:30px 0 10px;text
 
   <div class="sechead"><span class="sec-tag">Ecosistema</span><h2>Servicios públicos verificables</h2></div>
   <div class="grid">
+    <a class="card card-featured" href="https://soluciones.pruebapublica.com/?utm_source=pruebapublica&amp;utm_medium=card&amp;utm_campaign=launch-soluciones-2026" target="_blank" rel="noopener noreferrer">
+      <div class="thumb"><img src="https://soluciones.pruebapublica.com/assets/og.png" alt="Soluciones · Prueba Pública · Tarjeta Viva, Agenda, Negocio Visible y Protección Digital" loading="lazy"></div>
+      <div class="body">
+        <div class="svc">✨ Soluciones · Nuevo microsite</div>
+        <h3>Herramientas para pequeños negocios y profesionales</h3>
+        <div class="desc">Tarjeta Viva con VuelveQR, Agenda local-first, Negocio Visible y Protección Digital. Incluye el Planificador 2027 para imprimir, gratis y sin registro.</div>
+        <div class="foot"><span class="src">Tarjeta Viva · Agenda · Negocio Visible · Protección Digital</span><span class="cta">Entrar en Soluciones →</span></div>
+      </div>
+    </a>
     <a class="card" href="https://analisis.pruebapublica.com" target="_blank" rel="noopener noreferrer">
       <div class="thumb"><img src="https://analisis.pruebapublica.com/og-preview.png" alt="Análisis · blog de geopolítica" loading="lazy"></div>
       <div class="body">
