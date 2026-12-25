@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Microservicios · Prueba Pública</title>
+<meta name="description" content="Índice de microservicios públicos de Prueba Pública: análisis, vivienda, elecciones, datos oficiales, verificación y herramientas locales. Cada servicio con su dominio y su fuente.">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="Microservicios · Prueba Pública">
+<meta property="og:description" content="Análisis, datos oficiales y herramientas verificables de Prueba Pública, organizados por tema.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.pruebapublica.com/microservicios.html">
+<meta property="og:site_name" content="Prueba Pública">
+<meta property="og:locale" content="es_ES">
+<meta property="og:image" content="https://www.pruebapublica.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Microservicios · Prueba Pública">
+<meta name="twitter:description" content="Índice de microservicios públicos de Prueba Pública.">
+<meta name="twitter:image" content="https://www.pruebapublica.com/og.png">
+<link rel="canonical" href="https://www.pruebapublica.com/microservicios.html">
+<link rel="icon" href="/og.png" type="image/png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"CollectionPage","name":"Microservicios · Prueba Pública","url":"https://www.pruebapublica.com/microservicios.html","isPartOf":{"@type":"WebSite","name":"Prueba Pública","url":"https://www.pruebapublica.com"},"hasPart":[{"@type":"WebSite","name":"Análisis","url":"https://analisis.pruebapublica.com/"},{"@type":"WebSite","name":"Vivienda","url":"https://vivienda.pruebapublica.com/"},{"@type":"WebSite","name":"Observatorio Electoral 29N","url":"https://elecciones29n.pruebapublica.com/"},{"@type":"WebSite","name":"OEIP","url":"https://oeip.pruebapublica.com/"},{"@type":"WebSite","name":"Politicus","url":"https://politicus.pruebapublica.com/"},{"@type":"WebSite","name":"CeutaWatch","url":"https://ceutawatch.pruebapublica.com/"},{"@type":"WebSite","name":"Atlas Zona Gris","url":"https://zonagris.pruebapublica.com/"},{"@type":"WebSite","name":"Compromiso Electoral","url":"https://cumplimiento.pruebapublica.com/"},{"@type":"WebSite","name":"Municipales 2027","url":"https://municipales2027.pruebapublica.com/"},{"@type":"WebSite","name":"indie","url":"https://indie.pruebapublica.com/"},{"@type":"WebSite","name":"Lotería Hash","url":"https://loteria-hash.pruebapublica.com/"},{"@type":"WebSite","name":"Pulso del Bolsillo","url":"https://pulso.pruebapublica.com/"},{"@type":"WebSite","name":"Agenda","url":"https://agenda.pruebapublica.com/"},{"@type":"WebSite","name":"Soluciones","url":"https://soluciones.pruebapublica.com/"},{"@type":"WebSite","name":"Negocio Visible","url":"https://negocio.pruebapublica.com/"},{"@type":"WebSite","name":"Tarjeta Viva","url":"https://tarjetas.pruebapublica.com/"},{"@type":"WebSite","name":"MochilaQR","url":"https://mochilaqr.pruebapublica.com/"}]}
+</script>
+<style>
+:root{--bg:#0B0F17;--bg-panel:#121826;--bg-panel-2:#171F30;--line:#232B3D;--text:#E7EBF3;--text-dim:#8993A8;--text-faint:#576076;--amber:#FFB454;--green:#34D399;--hover-border:#6b5a3a;--sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;--mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace}
+:root[data-theme="light"]{--bg:#F4F6FB;--bg-panel:#FFFFFF;--bg-panel-2:#EAEEF6;--line:#D6DDEA;--text:#16202E;--text-dim:#5B6B84;--text-faint:#8A97AC;--amber:#D9820A;--green:#0E9F6E;--hover-border:#B0894B}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.5;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:32px 24px 60px}
+.top{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-bottom:28px}
+.brand{font-family:var(--mono);font-size:13px;display:flex;align-items:center;gap:8px;color:var(--text);text-decoration:none}
+.brand .dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 8px var(--green)}
+.top-right{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.top-link{font-family:var(--mono);font-size:12px;color:var(--text-dim);text-decoration:none}
+.top-link:hover{color:var(--amber)}
+.theme-btn{font-family:var(--mono);font-size:12px;font-weight:600;color:var(--text-dim);background:var(--bg-panel);border:1px solid var(--line);border-radius:999px;padding:7px 14px;cursor:pointer}
+.theme-btn:hover{color:var(--amber);border-color:var(--hover-border)}
+.hero{padding:12px 0 26px;max-width:820px}
+.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--amber);font-weight:600;margin-bottom:12px}
+.hero h1{font-size:clamp(30px,5vw,42px);line-height:1.1;letter-spacing:-.02em;font-weight:800;margin-bottom:12px}
+.hero p{font-size:16px;color:var(--text-dim);max-width:720px}
+.hero .note{font-size:13px;margin-top:10px;color:var(--text-faint)}
+.sechead{margin-top:34px;margin-bottom:14px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.sec-tag{font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--amber);border:1px solid var(--hover-border);border-radius:999px;padding:3px 12px}
+.sechead h2{font-size:21px;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.grid{grid-template-columns:1fr}.wrap{padding:22px 16px 44px}}
+.card{display:flex;flex-direction:column;gap:8px;background:var(--bg-panel);border:1px solid var(--line);border-radius:13px;padding:16px 17px;text-decoration:none;color:var(--text);transition:border-color .15s ease,transform .15s ease}
+.card:hover{border-color:var(--hover-border);transform:translateY(-2px)}
+.card .kind{font-family:var(--mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--text-faint)}
+.card h3{font-size:17px;line-height:1.25;font-weight:750}
+.card p{font-size:13px;line-height:1.5;color:var(--text-dim);flex:1}
+.card .go{font-family:var(--mono);font-size:11px;font-weight:700;color:var(--amber);display:flex;justify-content:space-between;gap:10px;align-items:center}
+.card .host{color:var(--text-faint);font-weight:400;overflow-wrap:anywhere}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:24px 0 6px;text-align:center;font-family:var(--mono);font-size:12px;color:var(--text-dim)}
+.foot-links{display:flex;gap:20px;justify-content:center;flex-wrap:wrap;margin-bottom:12px}
+.foot-links a{color:var(--text-dim);text-decoration:none}
+.foot-links a:hover{color:var(--amber)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a class="brand" href="/"><span class="dot"></span> pruebapublica.com</a>
+    <div class="top-right">
+      <a class="top-link" href="/">Inicio</a>
+      <a class="top-link" href="/suscribirse.html">Recibir avisos</a>
+      <button class="theme-btn" type="button" onclick="toggleTheme()"><span id="theme-ico">☀️</span> <span id="theme-txt">claro</span></button>
+    </div>
+  </div>
+
+  <div class="hero">
+    <div class="eyebrow">Índice del ecosistema · Prueba Pública</div>
+    <h1>Microservicios públicos</h1>
+    <p>Cada servicio es un nodo independiente, con su dominio, su método y su fuente. Aquí están todos los microservicios públicos activos para pasar de uno a otro sin buscar a ciegas.</p>
+    <p class="note">Sin cookies ni rastreo publicitario. Los servicios gratuitos siguen siendo gratuitos; los que tienen coste lo indican en su propia web.</p>
+  </div>
+
+  <div class="sechead"><span class="sec-tag">Análisis y observatorios</span><h2>Datos, documentación y lectura crítica</h2></div>
+  <div class="grid">
+    <a class="card" href="https://analisis.pruebapublica.com/">
+      <span class="kind">Análisis</span>
+      <h3>Geopolítica, poder y seguridad</h3>
+      <p>Ensayos y análisis con fuentes enlazadas: geopolítica, defensa, zona gris, elecciones y método. Sin filiación.</p>
+      <span class="go">Leer los análisis →<span class="host">analisis.pruebapublica.com</span></span>
+    </a>
+    <a class="card" href="https://vivienda.pruebapublica.com/">
+      <span class="kind">Vivienda</span>
+      <h3>Observatorio de la vivienda</h3>
+      <p>Precios oficiales, lanzamientos, ejecuciones hipotecarias, VUT y normativa. Datos por CCAA, con fuente, fecha y límites.</p>
+      <span class="go">Ver los datos →<span class="host">vivienda.pruebapublica.com</span></span>
+    </a>
+    <a class="card" href="https://elecciones29n.pruebapublica.com/">
+      <span class="kind">Observatorio Electoral 29N</span>
+      <h3>Sondeos, censo y territorio</h3>
+      <p>Media de sondeos, rango, censo, participación histórica, fichas provinciales y robustez del dato. Sin pronóstico ni estimación de voto.</p>
+      <span class="go">Abrir el observatorio →<span class="host">elecciones29n.pruebapublica.com</span></span>
+    </a>
+    <a class="card" href="https://oeip.pruebapublica.com/">
+      <span class="kind">OEIP</span>
+      <h3>Vivienda, encuestas e indicadores</h3>
+      <p>Expedientes con datos oficiales, ficha técnica, reproducibilidad y límites. Cada estudio con su fuente y su método.</p>
+      <span class="go">Ver los estudios →<span class="host">oeip.pruebapublica.com</span></span>
+    </a>
+    <a class="card" href="https://politicus.pruebapublica.com/">
+      <span class="kind">Politicus</span>
+      <h3>Ciencia política y vida pública</h3>
+      <p>Índice editorial de observatorios: demoscopia, fiscalización, teoría política y esfera pública. Datos, método y límites declarados.</p>
+      <span class="go">Entrar en Politicus →<span class="host">politicus.pruebapublica.com</span></span>
+    </a>
+    <a class="card" href="https://ceutawatch.pruebapublica.com/">
+      <span class="kind">CeutaWatch</span>
+      <h3>Investigación documental sobre Ceuta</h3>
+      <p>Seguimiento de fuentes, documentos y acontecimientos con archivo, metodología y estado de revisión.</p>
+      <span class="go">Ver CeutaWatch →<span class="host">ceutawatch.pruebapublica.com</span></span>
+    </a>
+    <a class="card" href="https://zonagris.pruebapublica.com/">
+      <span class="kind">Atlas Zona Gris</span>
+      <h3>Acontecimientos e infraestructuras</h3>
+      <p>Mapa y registro de episodios de zona gris y seguridad, con fuentes, alcance y límites. Documentar sin atribuir.</p>
+      <span class="go">Abrir el atlas →<span class="host">zonagris.pruebapublica.com</span></span>
+    </a>
+    <a class="card" href="https://cumplimiento.pruebapublica.com/">
+      <span class="kind">Compromiso Electoral</span>
+      <h3>Promesas contrastadas con el BOE</h3>
+      <p>Seguimiento documental de promesas electorales: cita, instrumento, resultado y límites. Sin ranking ni nota global.</p>
+      <span class="go">Abrir el panel →<span class="host">cumplimiento.pruebapublica.com</span></span>
+    </a>
+    <a class="card" href="https://municipales2027.pruebapublica.com/">
+      <span class="kind">Municipales 2027</span>
+      <h3>Resultados y datos municipales</h3>
+      <p>Resultados de 2019 y 2023 por municipio de Murcia, con contexto electoral y datos abiertos para seguir la próxima cita.</p>
+      <span class="go">Ver municipales →<span class="host">municipales2027.pruebapublica.com</span></span>
+    </a>
+    <a class="card" href="https://indie.pruebapublica.com/">
+      <span class="kind">indie</span>
+      <h3>Linux, self-hosting y software hecho a mano</h3>
+      <p>Blog independiente sobre herramientas pequeñas, soberanía técnica y software que se puede entender y mantener.</p>
+      <span class="go">Leer indie →<span class="host">indie.pruebapublica.com</span></span>
+    </a>
+  </div>
+
+  <div class="sechead"><span class="sec-tag">Datos, verificación y utilidades</span><h2>Consultar, comprobar y organizar</h2></div>
+  <div class="grid">
+    <a class="card" href="https://loteria-hash.pruebapublica.com/">
+      <span class="kind">Lotería Hash</span>
+      <h3>Registro verificable de participaciones</h3>
+      <p>Reparto de décimos o sorteos compartidos con cadena de hashes, comprobante privado y aceptación del partícipe.</p>
+      <span class="go">Dejar el reparto →<span class="host">loteria-hash.pruebapublica.com</span></span>
+    </a>
+    <a class="card" href="https://pulso.pruebapublica.com/">
+      <span class="kind">Pulso del Bolsillo</span>
+      <h3>Precios de la cesta cotidiana</h3>
+      <p>Qué cuesta alimentarse, calentarse, desplazarse o comunicarse en cinco países europeos. Índice reproducible, no es el IPC oficial.</p>
+      <span class="go">Ver el pulso →<span class="host">pulso.pruebapublica.com</span></span>
+    </a>
+    <a class="card" href="https://agenda.pruebapublica.com/">
+      <span class="kind">Agenda</span>
+      <h3>Agenda personal local-first</h3>
+      <p>Planifica el día, notas, ideas y diario sin cuenta ni registro. Los datos se quedan en tu navegador; funciona sin conexión.</p>
+      <span class="go">Abrir la agenda →<span class="host">agenda.pruebapublica.com</span></span>
+    </a>
+  </div>
+
+  <div class="sechead"><span class="sec-tag">Soluciones y herramientas</span><h2>Para personas, negocios y entidades</h2></div>
+  <div class="grid">
+    <a class="card" href="https://soluciones.pruebapublica.com/">
+      <span class="kind">Soluciones</span>
+      <h3>Catálogo de herramientas propias</h3>
+      <p>Tarjeta Viva, Agenda, Negocio Visible, Protección Digital y Caja Viva. Sin cuentas raras: prueba, comprueba y decide.</p>
+      <span class="go">Ver Soluciones →<span class="host">soluciones.pruebapublica.com</span></span>
+    </a>
+    <a class="card" href="https://negocio.pruebapublica.com/">
+      <span class="kind">Negocio Visible</span>
+      <h3>Fichas comerciales con QR</h3>
+      <p>Página propia para autónomos, profesionales y pequeños negocios: servicios, contacto, QR estable y cartel imprimible.</p>
+      <span class="go">Ver Negocio Visible →<span class="host">negocio.pruebapublica.com</span></span>
+    </a>
+    <a class="card" href="https://tarjetas.pruebapublica.com/">
+      <span class="kind">Tarjeta Viva</span>
+      <h3>Tarjetas digitales con QR</h3>
+      <p>Tarjetas personales, profesionales, felicitaciones y VuelveQR para objetos perdidos. Sin apps obligatorias.</p>
+      <span class="go">Crear una tarjeta →<span class="host">tarjetas.pruebapublica.com</span></span>
+    </a>
+    <a class="card" href="https://mochilaqr.pruebapublica.com/">
+      <span class="kind">MochilaQR</span>
+      <h3>Checklist +72 h y QR de preparación</h3>
+      <p>Checklist local de 80 elementos, plan familiar, QR de auditoría sin datos personales y tarjeta opcional para compartir.</p>
+      <span class="go">Abrir MochilaQR →<span class="host">mochilaqr.pruebapublica.com</span></span>
+    </a>
+  </div>
+
+  <div class="sechead"><span class="sec-tag">Ecosistema Viaje Inteligencia</span><h2>Datos en vivo y seguimiento</h2></div>
+  <div class="grid">
+    <a class="card" href="https://www.viajeinteligencia.com/">
+      <span class="kind">Viaje Inteligencia</span>
+      <h3>Puerta de entrada al ecosistema</h3>
+      <p>Servicios OSINT en vivo, datos oficiales y acceso a las herramientas del ecosistema.</p>
+      <span class="go">Abrir Viaje Inteligencia →<span class="host">www.viajeinteligencia.com</span></span>
+    </a>
+    <a class="card" href="https://nearme.viajeinteligencia.com/">
+      <span class="kind">NearMe</span>
+      <h3>Datos de España en vivo</h3>
+      <p>Incendios, tráfico, calidad del aire, embalses, trenes y alertas por zona.</p>
+      <span class="go">Abrir NearMe →<span class="host">nearme.viajeinteligencia.com</span></span>
+    </a>
+    <a class="card" href="https://radar.viajeinteligencia.com/">
+      <span class="kind">Radar</span>
+      <h3>Emergencias y alertas</h3>
+      <p>Retrasos de trenes, sismos, nivel de nieve, embalses y seguimiento de emergencias.</p>
+      <span class="go">Abrir el radar →<span class="host">radar.viajeinteligencia.com</span></span>
+    </a>
+    <a class="card" href="https://fimi.viajeinteligencia.com/">
+      <span class="kind">FIMI · Observatorio</span>
+      <h3>Observatorio de lo publicado</h3>
+      <p>Seguimiento de fuentes, narrativas y amplificación, con método y límites a la vista.</p>
+      <span class="go">Abrir el observatorio →<span class="host">fimi.viajeinteligencia.com</span></span>
+    </a>
+  </div>
+
+  <footer>
+    <div class="foot-links">
+      <a href="/">Inicio</a>
+      <a href="/about.html">About</a>
+      <a href="/suscribirse.html">Recibir avisos</a>
+      <a href="/privacidad.html">Privacidad</a>
+    </div>
+    <p>Prueba Pública · microservicios independientes · 2026</p>
+  </footer>
+</div>
+<script>
+function toggleTheme(){
+  var root=document.documentElement;
+  var dark=root.getAttribute('data-theme')!=='light';
+  root.setAttribute('data-theme', dark?'light':'dark');
+  document.getElementById('theme-ico').textContent = dark?'🌙':'☀️';
+  document.getElementById('theme-txt').textContent = dark?'oscuro':'claro';
+  try{localStorage.setItem('tema', dark?'light':'dark');}catch(e){}
+}
+try{
+  var t=localStorage.getItem('tema');
+  if(t==='light'){document.documentElement.setAttribute('data-theme','light');}
+}catch(e){}
+</script>
+</body>
+</html>

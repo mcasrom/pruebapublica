@@ -13,4 +13,6 @@
     <priority>0.5</priority>
   </url>
 <url><loc>https://www.pruebapublica.com/suscribirse.html</loc><lastmod>2026-11-19</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
+<url><loc>https://www.pruebapublica.com/privacidad.html</loc><lastmod>2026-11-21</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+<url><loc>https://www.pruebapublica.com/microservicios.html</loc><lastmod>2026-12-25</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>
