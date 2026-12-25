@@ -42,14 +42,18 @@ html[data-theme="dark"] body{background:#0b1422;color:#e7eef7}html[data-theme="d
 <label class="tag"><input type="checkbox" name="tag" value="fimi"><span><b>FIMI</b><span>Amplificación y desinformación</span></span></label>
 <label class="tag"><input type="checkbox" name="tag" value="vivienda"><span><b>Vivienda</b><span>Datos oficiales de vivienda</span></span></label>
 <label class="tag"><input type="checkbox" name="tag" value="cumplimiento"><span><b>Cumplimiento</b><span>Promesas electorales</span></span></label>
+<label class="tag"><input type="checkbox" name="tag" value="pulso-resultados"><span><b>Pulso · resultados</b><span>Nuevo ICB mensual</span></span></label>
+<label class="tag"><input type="checkbox" name="tag" value="pulso-metodo"><span><b>Pulso · método</b><span>Cambios de cesta o pesos</span></span></label>
+<label class="tag"><input type="checkbox" name="tag" value="pulso-correcciones"><span><b>Pulso · correcciones</b><span>Datos corregidos e incidencias</span></span></label>
 </div></fieldset>
 <label for="email">Tu correo</label><input id="email" name="email" type="email" autocomplete="email" required placeholder="tu@correo.com">
+<div style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden" aria-hidden="true"><label for="website">No rellenar</label><input id="website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
 <button type="submit">Recibir avisos</button>
-<p class="note">Doble confirmación: te enviaré un correo para confirmar. No comparto tu dirección. Baja en un clic.</p>
+<p class="note">Doble confirmación: te enviaré un correo para confirmar. No comparto tu dirección. Baja en un clic. <a href="/privacidad.html">Privacidad</a>.</p>
 <div id="msg" class="msg" role="status"></div>
 </form>
 <p class="note">También puedes seguir por <a href="https://mastodon.social/@viajeinteligencia">Mastodon</a>, <a href="https://bsky.app/profile/viajeinteligencia.bsky.social">Bluesky</a> o el <a href="https://t.me/observatorio_amp">canal de Telegram</a>.</p>
-</main><footer>Prueba Pública · datos abiertos · sin cookies</footer>
+</main><footer>Prueba Pública · datos abiertos · sin cookies · <a href="/privacidad.html">Privacidad</a></footer>
 </div><script>
 (() => {
   const params = new URLSearchParams(location.search);
@@ -63,7 +67,7 @@ html[data-theme="dark"] body{background:#0b1422;color:#e7eef7}html[data-theme="d
     const tags = [...form.querySelectorAll('input[name=tag]:checked')].map(i => i.value);
     msg.className = 'msg'; msg.textContent = 'Enviando…';
     try {
-      const r = await fetch('/api/subscribe', {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({email, tags, source:'hub', page: location.pathname})});
+      const r = await fetch('/api/subscribe', {method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({email, tags, hp: form.website ? form.website.value : '', source: params.get('source') || 'hub', page: location.pathname})});
       const d = await r.json();
       if (!r.ok) throw new Error(d.error || 'No se pudo completar');
       msg.className = 'msg ok'; msg.textContent = d.already ? 'Ya estabas en la lista.' : 'Revisa tu correo para confirmar la suscripción.';
