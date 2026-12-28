@@ -1,0 +1,2 @@
+id,ambito,indicador,definicion,fuente,unidad,periodo,anio,valor,nacional,estado,source_url,nota
+salud-medicos-1000,Salud,Médicos hospitalarios por 1.000 habitantes,Profesionales en ejercicio por población,CARM / CREM,ratio,Anual,2020,2.642,,validado,http://econet.carm.es/web/crem/inicio/-/crem/sicrem/PU260/excel/sec8.xls,"CARM · Indicadores Hospitalarios, PU260, tabla 7. Último año: 2020. No incluye atención primaria."

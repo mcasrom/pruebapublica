@@ -1,0 +1,15 @@
+{
+  "id": "dependencia-beneficiarios",
+  "ambito": "Protección social",
+  "indicador": "Personas beneficiarias de dependencia",
+  "definicion": "Personas con prestación o servicio reconocido",
+  "fuente": "IMSERSO/SISAAD",
+  "unidad": "personas",
+  "periodo": "Mensual",
+  "anio": "2026-10",
+  "valor": 53234,
+  "nacional": null,
+  "estado": "validado",
+  "source_url": "https://imserso.es/documents/20123/11151734/estsisaad_20261031.xlsx/518fe91c-90f1-4e66-d4ea-f80a6ff9af58",
+  "nota": "IMSERSO/SISAAD a 31-10-2026. Personas con resolución de PIA; prestación efectiva: 52.829 (99,2 %)."
+}

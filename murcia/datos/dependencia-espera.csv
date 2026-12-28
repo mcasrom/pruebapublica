@@ -1,0 +1,2 @@
+id,ambito,indicador,definicion,fuente,unidad,periodo,anio,valor,nacional,estado,source_url,nota
+dependencia-espera,Protección social,Lista de espera de dependencia,Personas pendientes de resolución o prestación,IMSERSO/SISAAD,personas,Mensual,2026-10,9274,,validado,https://imserso.es/documents/20123/11151734/estsisaad_20261031.xlsx/518fe91c-90f1-4e66-d4ea-f80a6ff9af58,"IMSERSO/SISAAD a 31-10-2026. Pendientes de grado o PIA desde hace 6 meses o más, sin motivo de exclusión."

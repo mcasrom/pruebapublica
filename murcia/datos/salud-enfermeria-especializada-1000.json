@@ -1,0 +1,15 @@
+{
+  "id": "salud-enfermeria-especializada-1000",
+  "ambito": "Salud",
+  "indicador": "Personal de enfermería en atención especializada por 1.000 habitantes",
+  "definicion": "Personal de enfermería efectivo en atención especializada por población",
+  "fuente": "SNS · SIAE",
+  "unidad": "ratio",
+  "periodo": "Anual",
+  "anio": 2024,
+  "valor": 3.74,
+  "nacional": 3.91,
+  "estado": "validado",
+  "source_url": "https://www.sanidad.gob.es/estadEstudios/sistInfSanit/atHospitalaria/siae/Informes/docs/Tablas_PERSONAL.xlsx",
+  "nota": "INCLASNS 4070. SIAE 2024, tabla 3.6; 3,74 por 1.000 hab. (API 3,73578, redondeado). Personal efectivo a 31-12; incluye enfermería del centro; falta documentar la fuente del denominador poblacional."
+}

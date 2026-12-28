@@ -1,0 +1,15 @@
+{
+  "id": "salud-enfermeria-primaria-1000",
+  "ambito": "Salud",
+  "indicador": "Personal de enfermería en atención primaria por 1.000 personas asignadas",
+  "definicion": "Plazas de enfermería del EAP por población asignada",
+  "fuente": "SNS · SIAP",
+  "unidad": "ratio",
+  "periodo": "Anual",
+  "anio": 2025,
+  "valor": 0.6299,
+  "nacional": null,
+  "estado": "validado",
+  "source_url": "https://www.sanidad.gob.es/estadEstudios/sistInfSanit/atPrimariaUrgExtraH/siapActividad/AtencionPrimaria/docs/SIAP_2025_CA.pdf",
+  "nota": "INCLASNS 4080. SIAP 2025, tablas 5-1 y 1-1; 998 plazas / 1.584.371 personas asignadas = 0,6299 por 1.000 (API 0,629903). Son plazas/puestos dotados presupuestariamente, no personas."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "salud-espera-primera-consulta-1000",
+  "ambito": "Salud",
+  "indicador": "Pacientes en espera de primera consulta en atención especializada por 1.000 habitantes",
+  "definicion": "Pacientes en espera estructural de primera consulta de atención especializada por 1.000 habitantes",
+  "fuente": "SNS · SISLE",
+  "unidad": "ratio",
+  "periodo": "Anual",
+  "anio": 2025,
+  "valor": 70.53,
+  "nacional": 84.42,
+  "estado": "validado",
+  "source_url": "https://www.sanidad.gob.es/estadEstudios/sistInfSanit/atHospitalaria/sisle/informesSISLE/docs/LISTAS_PUBLICACION_Dic_2025_rectificado.pdf",
+  "nota": "INCLASNS 8100. SISLE-SNS, indicadores resumen diciembre 2025; 70,53 pacientes en espera estructural de primera consulta por 1.000 hab.; denominador: población de Tarjeta Sanitaria a la fecha de corte."
+}

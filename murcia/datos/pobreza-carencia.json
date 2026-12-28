@@ -1,0 +1,15 @@
+{
+  "id": "pobreza-carencia",
+  "ambito": "Protección social",
+  "indicador": "Carencia material y social",
+  "definicion": "Hogares con privación en varios indicadores",
+  "fuente": "INE / ECV",
+  "unidad": "%",
+  "periodo": "Anual",
+  "anio": 2025,
+  "valor": 19.1,
+  "nacional": 15.4,
+  "estado": "validado",
+  "source_url": "https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/68033?nult=1",
+  "nota": ""
+}

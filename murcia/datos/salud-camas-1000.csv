@@ -1,0 +1,2 @@
+id,ambito,indicador,definicion,fuente,unidad,periodo,anio,valor,nacional,estado,source_url,nota
+salud-camas-1000,Salud,Camas hospitalarias por 1.000 habitantes,Camas hospitalarias del CNH por población,SNS · CNH,ratio,Anual,2025,3.16,,validado,https://www.sanidad.gob.es/estadEstudios/estadisticas/sisInfSanSNS/ofertaRecursos/hospitales/docs/CNH_2025.xlsx,"Catálogo Nacional de Hospitales 2025; 5.015 camas en 29 centros; público 2,12 y privado 1,02 por 1.000. No es la serie PU261 (2020) y no distingue camas instaladas/funcionantes."

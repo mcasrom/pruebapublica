@@ -1,0 +1,15 @@
+{
+  "id": "pobreza-s80-s20",
+  "ambito": "Protección social",
+  "indicador": "Desigualdad S80/S20",
+  "definicion": "Ratio de renta del quintil superior frente al inferior",
+  "fuente": "INE / ECV",
+  "unidad": "ratio",
+  "periodo": "Anual",
+  "anio": 2025,
+  "valor": 5.1,
+  "nacional": 5.2,
+  "estado": "validado",
+  "source_url": "https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/76846?nult=1",
+  "nota": ""
+}

@@ -1,0 +1,2 @@
+id,ambito,indicador,definicion,fuente,unidad,periodo,anio,valor,nacional,estado,source_url,nota
+edu-pisa,Educación,PISA 2022 · Matemáticas,"Competencia en lectura, matemáticas y ciencias",MEFP/OCDE,puntos,2022,2022,463.21,473.74,validado,https://www.educacionfpydeportes.gob.es/inee/evaluaciones-internacionales/pisa/pisa-2022/pisa-2022-informes-es.html,"MEFP PISA 2022, tabla 2.1; comparación con Total UE. Lectura Murcia 468,2 (UE 474,7); ciencias 481,6 (UE 484,3)."

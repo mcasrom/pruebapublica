@@ -1,0 +1,15 @@
+{
+  "id": "pobreza-arope",
+  "ambito": "Protección social",
+  "indicador": "Tasa AROPE",
+  "definicion": "Riesgo de pobreza o exclusión social",
+  "fuente": "INE / ECV",
+  "unidad": "%",
+  "periodo": "Anual",
+  "anio": 2025,
+  "valor": 32.8,
+  "nacional": 25.5,
+  "estado": "validado",
+  "source_url": "https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/29288?nult=1",
+  "nota": ""
+}

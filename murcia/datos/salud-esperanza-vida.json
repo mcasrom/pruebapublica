@@ -1,0 +1,15 @@
+{
+  "id": "salud-esperanza-vida",
+  "ambito": "Salud",
+  "indicador": "Esperanza de vida al nacer",
+  "definicion": "Media de años que se espera vivir al nacer",
+  "fuente": "INE",
+  "unidad": "años",
+  "periodo": "Anual",
+  "anio": 2025,
+  "valor": 83.348583,
+  "nacional": 84.052585,
+  "estado": "validado",
+  "source_url": "https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/67234?nult=1",
+  "nota": ""
+}

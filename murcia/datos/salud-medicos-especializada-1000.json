@@ -1,0 +1,15 @@
+{
+  "id": "salud-medicos-especializada-1000",
+  "ambito": "Salud",
+  "indicador": "Personal médico en atención especializada por 1.000 habitantes",
+  "definicion": "Personal médico efectivo en atención especializada por población",
+  "fuente": "SNS · SIAE",
+  "unidad": "ratio",
+  "periodo": "Anual",
+  "anio": 2024,
+  "valor": 2.13,
+  "nacional": 2.21,
+  "estado": "validado",
+  "source_url": "https://www.sanidad.gob.es/estadEstudios/sistInfSanit/atHospitalaria/siae/Informes/docs/Tablas_PERSONAL.xlsx",
+  "nota": "INCLASNS 4050. SIAE 2024, tabla 3.6; 2,13 por 1.000 hab. (API 2,13455, redondeado). Personal efectivo a 31-12; incluye médicos del centro; excluye MIR, becarios y voluntarios; falta documentar la fuente del denominador poblacional."
+}

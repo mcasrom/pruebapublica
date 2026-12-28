@@ -1,0 +1,15 @@
+{
+  "id": "pobreza-baja-intensidad",
+  "ambito": "Protección social",
+  "indicador": "Baja intensidad de trabajo",
+  "definicion": "Hogares con empleo por debajo del umbral",
+  "fuente": "INE / ECV",
+  "unidad": "%",
+  "periodo": "Anual",
+  "anio": 2025,
+  "valor": 9.5,
+  "nacional": 8.0,
+  "estado": "validado",
+  "source_url": "https://www.ine.es/jaxiT3/Tabla.htm?t=29288",
+  "nota": ""
+}

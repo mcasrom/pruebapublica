@@ -1,0 +1,15 @@
+{
+  "id": "edu-gasto-alumno",
+  "ambito": "Educación",
+  "indicador": "Gasto público por alumno no universitario",
+  "definicion": "Gasto público por estudiante",
+  "fuente": "MEFP",
+  "unidad": "euros",
+  "periodo": "Anual",
+  "anio": 2023,
+  "valor": 6088.0,
+  "nacional": 6851.0,
+  "estado": "validado",
+  "source_url": "https://www.educacionfpydeportes.gob.es/dam/jcr:5d6ffa47-ff10-48d7-af1d-a43245a562cf/b4.xlsx",
+  "nota": "Gasto público por alumno público y concertado; enseñanza no universitaria; año 2023."
+}

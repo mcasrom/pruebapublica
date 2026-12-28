@@ -1,0 +1,15 @@
+{
+  "id": "edu-abandono-temprano",
+  "ambito": "Educación",
+  "indicador": "Abandono educativo temprano",
+  "definicion": "Porcentaje de 18-24 años sin secundaria postobligatoria",
+  "fuente": "MEFP / EPA",
+  "unidad": "%",
+  "periodo": "Anual",
+  "anio": 2025,
+  "valor": 20.58,
+  "nacional": 12.8,
+  "estado": "validado",
+  "source_url": "https://estadisticas.educacion.gob.es/EducaJaxiPx/Datos.htm?path=/laborales/epa/indi/l0/&file=indi_01.px",
+  "nota": "EPA/MEFP; 18-24 años; ambos sexos; tabla por comunidad autónoma."
+}

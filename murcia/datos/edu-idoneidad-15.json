@@ -1,0 +1,15 @@
+{
+  "id": "edu-idoneidad-15",
+  "ambito": "Educación",
+  "indicador": "Tasa de idoneidad a los 15 años",
+  "definicion": "Alumnado en curso teórico correspondiente",
+  "fuente": "MEFP",
+  "unidad": "%",
+  "periodo": "Curso 2023-24",
+  "anio": "2023-24",
+  "valor": 69.0,
+  "nacional": 75.7,
+  "estado": "validado",
+  "source_url": "https://www.educacionfpydeportes.gob.es/dam/jcr:e9366cb1-7e92-438b-8a65-36bc8d8a0800/c2.xlsx",
+  "nota": "MEFP C2.1; alumnado en el curso teórico correspondiente; 2023-24."
+}

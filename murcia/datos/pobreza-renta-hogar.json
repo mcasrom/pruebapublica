@@ -1,0 +1,15 @@
+{
+  "id": "pobreza-renta-hogar",
+  "ambito": "Protección social",
+  "indicador": "Renta media por hogar",
+  "definicion": "Renta neta media anual por hogar",
+  "fuente": "INE / ECV",
+  "unidad": "euros",
+  "periodo": "Anual",
+  "anio": 2025,
+  "valor": 34155.0,
+  "nacional": 38994.0,
+  "estado": "validado",
+  "source_url": "https://servicios.ine.es/wstempus/js/ES/DATOS_TABLA/49146?nult=1",
+  "nota": ""
+}
